@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Mobile-first viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Halaman ucapan terima kasih yang tulus dan penuh rasa syukur."
+    />
+    <title>Terima Kasih</title>
+
+    <!-- Google Fonts: Cormorant Garamond (display elegan) + DM Sans (body bersih) + Pinyon Script (signature) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============================================================
+       SECTION 1: HERO
+       Layar penuh dengan judul besar dan dekorasi halus
+  ============================================================ -->
+    <section class="hero" id="hero">
+      <!-- Dekorasi daun outline tipis (SVG inline agar ringan) -->
+      <div class="hero__leaves" aria-hidden="true">
+        <!-- Daun kiri atas -->
+        <svg
+          class="leaf leaf--tl"
+          viewBox="0 0 120 200"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M60 190 C20 150 5 100 20 50 C35 0 80 10 90 60 C100 110 80 160 60 190Z"
+            stroke="rgba(250,240,202,0.18)"
+            stroke-width="1.2"
+            fill="none"
+          />
+          <path
+            d="M60 190 C60 130 60 80 60 20"
+            stroke="rgba(250,240,202,0.12)"
+            stroke-width="0.8"
+            fill="none"
+          />
+          <path
+            d="M60 140 C40 120 25 100 30 80"
+            stroke="rgba(250,240,202,0.1)"
+            stroke-width="0.8"
+            fill="none"
+          />
+          <path
+            d="M60 110 C80 90 90 70 80 55"
+            stroke="rgba(250,240,202,0.1)"
+            stroke-width="0.8"
+            fill="none"
+          />
+        </svg>
+        <!-- Daun kanan bawah -->
+        <svg
+          class="leaf leaf--br"
+          viewBox="0 0 120 200"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            d="M60 10 C100 50 115 100 100 150 C85 200 40 190 30 140 C20 90 40 40 60 10Z"
+            stroke="rgba(250,240,202,0.15)"
+            stroke-width="1.2"
+            fill="none"
+          />
+          <path
+            d="M60 10 C60 70 60 120 60 180"
+            stroke="rgba(250,240,202,0.1)"
+            stroke-width="0.8"
+            fill="none"
+          />
+          <path
+            d="M60 60 C80 80 95 100 90 120"
+            stroke="rgba(250,240,202,0.08)"
+            stroke-width="0.8"
+            fill="none"
+          />
+        </svg>
+      </div>
+
+      <!-- Sparkles floating subtle -->
+      <div class="hero__sparkles" aria-hidden="true">
+        <!-- Diisi oleh JS: script.js akan inject elemen sparkle -->
+      </div>
+
+      <!-- Konten hero -->
+      <div class="hero__content">
+        <p class="hero__eyebrow">✦ &nbsp; Sebuah Ungkapan &nbsp; ✦</p>
+        <h1 class="hero__title">Terima<br />Kasih</h1>
+        <p class="hero__subtitle">
+          Dari hati yang paling dalam,<br />terima kasih.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       SECTION 2: MESSAGE
+       Pesan utama yang personal dan menyentuh
+  ============================================================ -->
+    <section class="message reveal-section" id="message">
+      <div class="message__inner">
+        <!-- Divider atas -->
+        <div class="divider" aria-hidden="true">
+          <span class="divider__line"></span>
+          <span class="divider__ornament">✦</span>
+          <span class="divider__line"></span>
+        </div>
+
+        <h2 class="message__title reveal-item">Untuk Bunda Dan Ustadz Guru</h2>
+
+        <p class="message__body reveal-item">e</p>
+
+        <!-- Divider bawah -->
+        <div class="divider divider--bottom" aria-hidden="true">
+          <span class="divider__line"></span>
+          <span class="divider__ornament">✦</span>
+          <span class="divider__line"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       SECTION 3: THANK YOU POINTS
+       3 card ucapan spesifik
+  ============================================================ -->
+    <section class="points reveal-section" id="points">
+      <div class="points__inner">
+        <h2 class="points__title reveal-item">Terima kasih untuk...</h2>
+
+        <div class="points__grid">
+          <!-- Card 1: Dukungan -->
+          <article class="card reveal-item" style="--delay: 0.1s">
+            <!-- Icon outline minimal -->
+            <div class="card__icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M20 34 C20 34 6 26 6 15 C6 10.5 9.5 7 14 7 C16.5 7 18.8 8.2 20 10.2 C21.2 8.2 23.5 7 26 7 C30.5 7 34 10.5 34 15 C34 26 20 34 20 34Z"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="card__title">
+              Bimbingan Selama Mengerjakan Graduation Project
+            </h3>
+            <p class="card__desc">
+              Terima kasih banyak karena sudah membimbing, menemani, dan
+              membantu aku selama proses mengerjakan GP. Dari awal yang masih
+              banyak bingung, sampai akhirnya proyek ini bisa selesai, semua
+              tidak lepas dari arahan, masukan, dan dukungan yang selalu
+              diberikan. Terima kasih karena sudah sabar menghadapi berbagai
+              pertanyaan, kesalahan, dan kebingungan yang mungkin sering aku
+              buat selama proses pengerjaan.✨
+            </p>
+          </article>
+
+          <!-- Card 2: Kebersamaan -->
+          <article class="card reveal-item" style="--delay: 0.2s">
+            <div class="card__icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <circle
+                  cx="14"
+                  cy="15"
+                  r="5.5"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                />
+                <circle
+                  cx="26"
+                  cy="15"
+                  r="5.5"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                />
+                <path
+                  d="M6 32 C6 27 9.5 24 14 24"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M34 32 C34 27 30.5 24 26 24"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M14 24 C14 24 17 26 20 26 C23 26 26 24 26 24"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <h3 class="card__title">Kebersamaan yang Berkesan</h3>
+            <p class="card__desc">
+              Selama mengerjakan GP, kebersamaan yang terjalin sangat berarti.
+              Terima kasih karena sudah menjadi pembimbing graduation project
+              yang sangant bagus dan berpengalaman, sehingga aku bisa belajar
+              banyak hal baru dan mengembangkan diri selama proses pengerjaan.
+              Terima kasih juga karena sudah memberikan dukungan dan semangat
+              yang selalu membuat aku merasa termotivasi untuk terus maju,
+              meskipun terkadang menghadapi tantangan dan kesulitan. Kebersamaan
+              ini benar-benar memberikan warna dan makna tersendiri dalam
+              perjalanan GP ini.✨
+            </p>
+          </article>
+
+          <!-- Card 3: Kebaikan -->
+          <article class="card reveal-item" style="--delay: 0.3s">
+            <div class="card__icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 40 40"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <polygon
+                  points="20,5 23.5,14.5 34,14.5 25.5,20.5 28.8,30 20,24 11.2,30 14.5,20.5 6,14.5 16.5,14.5"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 class="card__title">Kebaikan yang Tak Ternilai</h3>
+            <p class="card__desc">
+              Setiap kebaikan kecil maupun besar yang Anda berikan adalah hadiah
+              yang tak ternilai harganya.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       SECTION 4: MEMORIES / GALLERY
+       Horizontal scroll snap dengan gambar aesthetic
+  ============================================================ -->
+    <section class="memories reveal-section" id="memories">
+      <div class="memories__header">
+        <h2 class="memories__title reveal-item">Hasil Graduation Project</h2>
+        <p class="memories__hint reveal-item">← Geser untuk melihat →</p>
+      </div>
+
+      <!-- Horizontal scroll container -->
+      <div class="gallery" role="list" aria-label="Galeri kenangan">
+        <!-- 
+        Gambar menggunakan Unsplash source dengan parameter yang sudah ditentukan.
+        Ganti URL src dengan gambar Anda sendiri jika diperlukan.
+        loading="lazy" untuk performa.
+      -->
+        <figure
+          class="gallery__item reveal-item"
+          role="listitem"
+          style="--delay: 0s"
+        >
+          <div class="gallery__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=480&q=80&auto=format&fit=crop"
+              alt="Pemandangan gunung yang tenang"
+              loading="lazy"
+              width="300"
+              height="380"
+            />
+          </div>
+          <figcaption class="gallery__caption">Ketenangan bersama</figcaption>
+        </figure>
+
+        <figure
+          class="gallery__item reveal-item"
+          role="listitem"
+          style="--delay: 0.1s"
+        >
+          <div class="gallery__img-wrap">
+            <img
+              src="Screenshot 2026-06-02 075717.png"
+              alt="Gambar"
+              loading="lazy"
+              width="1915"
+              height="998"
+            />
+          </div>
+          <figcaption class="gallery__caption">Login Page</figcaption>
+        </figure>
+
+        <figure
+          class="gallery__item reveal-item"
+          role="listitem"
+          style="--delay: 0.2s"
+        >
+          <div class="gallery__img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=480&q=80&auto=format&fit=crop"
+              alt="Hamparan alam hijau yang damai"
+              loading="lazy"
+              width="300"
+              height="380"
+            />
+          </div>
+          <figcaption class="gallery__caption">Perjalanan indah</figcaption>
+        </figure>
+      </div>
+
+      <p class="memories__caption reveal-item">
+        Setiap momen bersama kalian adalah kenangan yang tak terlupakan.
+      </p>
+    </section>
+
+    <!-- ============================================================
+       SECTION 5: CLOSING QUOTE
+       Quote elegan dengan reveal animasi
+  ============================================================ -->
+    <section class="closing reveal-section" id="closing">
+      <div class="closing__inner">
+        <!-- Ornamen kutip -->
+        <span class="closing__ornament" aria-hidden="true">"</span>
+
+        <blockquote class="closing__quote reveal-item">
+          Terima kasih telah menjadi pembimbing yang sabar dan penuh perhatian
+          selama perjalanan GP ini. Semoga setiap ilmu, nasihat, dan kebaikan
+          yang diberikan menjadi amal yang terus mengalir dan dibalas dengan
+          keberkahan yang berlipat ganda. ✨
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       SECTION 6: SIGNATURE
+       Tanda tangan elegan dengan font script
+  ============================================================ -->
+    <section class="signature reveal-section" id="signature">
+      <div class="signature__inner reveal-item">
+        <!-- Garis dekoratif atas -->
+        <div class="signature__line-wrap" aria-hidden="true">
+          <span class="signature__line-short"></span>
+          <span class="signature__diamond">◆</span>
+          <span class="signature__line-short"></span>
+        </div>
+
+        <p class="signature__from">Dari,</p>
+        <p class="signature__name">Aimar</p>
+
+        <!-- Floating decoration bintang kecil -->
+        <div class="signature__deco" aria-hidden="true">
+          <span>✦</span>
+          <span>·</span>
+          <span>✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+    <footer class="footer">
+      <p class="footer__copy">© 2026 Terimakasih</p>
+      <p class="footer__credit">
+        Dibuat dengan
+        <span class="footer__heart" aria-label="cinta">♡</span> dan penuh rasa
+        syukur.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
